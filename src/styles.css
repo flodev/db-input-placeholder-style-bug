@@ -1,0 +1,77 @@
+@import "@db-ux-inner-source/db-theme/build/styles/webpack.css";
+
+@import "@db-ux/core-components/build/styles/webpack.css";
+@import "@db-ux/core-foundations/build/tailwind/theme/index.css";
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  font-family: sans-serif;
+}
+
+html {
+  color-scheme: light !important;
+}
+
+body {
+  padding: 24px;
+  background: #f3f5f8;
+}
+
+.app {
+  max-width: 860px;
+  background: white;
+  border: 1px solid #d8dee8;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.controls {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  background: white;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+code {
+  background: #f6f8fa;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/*
+  Workaround for DBInput + RHF: keep filled values in normal style instead of
+  placeholder-like italic styling.
+
+.db-input input:not(:placeholder-shown) {
+  font-style: normal;
+}
+
+.db-input
+  input:is(
+    [type="date"],
+    [type="datetime-local"],
+    [type="month"],
+    [type="week"],
+    [type="time"]
+  ):not(:placeholder-shown)::-webkit-datetime-edit {
+  font-style: normal;
+  opacity: 1;
+}
+
+*/
