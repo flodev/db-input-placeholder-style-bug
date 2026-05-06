@@ -31,3 +31,4 @@ From this folder:
 
 - This folder is self-contained and does not depend on app code from the monorepo.
 - It only uses React, React Hook Form, and DB UX packages.
+- you can enable the style fix in [style.css](./src/styles.css#L57)
